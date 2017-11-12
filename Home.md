@@ -1,12 +1,12 @@
-Current Features:
+### Current Features:
 
-Nether - overworld ratio changed to 1:1
-Chance for crop growth on eligible ticks reduced by 50%
+Nether - overworld ratio changed to 1:1  
+Chance for crop growth on eligible ticks reduced by 50%  
 
-To-do features:
+### To-do features:
 
-Wood 1:1 ratio
-Ore spawn rate reduced by x-amount - Includes: coal, iron, lapis lazuli, gold, diamond, redstone, emerald, & nether quartz
-Fishing success rate reduced by x-amount
-Animal reproduction rate reduced by x-amount - This could possibly be done by increasing the "cooldown" time between breeding
-Coordinates disabled (client only)
+Wood 1:1 ratio  
+Ore spawn rate reduced by x-amount - Includes: coal, iron, lapis lazuli, gold, diamond, redstone, emerald, & nether quartz  
+Fishing success rate reduced by x-amount  
+Animal reproduction rate reduced by x-amount - This could possibly be done by increasing the "cooldown" time between breeding  
+Coordinates disabled (client only)  
