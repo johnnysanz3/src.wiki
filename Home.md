@@ -12,4 +12,5 @@ Animal reproduction rate reduced by x-amount - This could possibly be done by in
 Reduce seeds dropped from grass
 Reduce seeds dropped from crops
 Increase damage from falling
+Reduce bonemeal success on crop growth
 Coordinates disabled (client only)  
