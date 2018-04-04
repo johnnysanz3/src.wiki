@@ -7,7 +7,6 @@ Animal breeding cooldown increased from 5 min to 25 minutes.
 ### To-do features:
 
 Wood 1 : 1 ratio  
-Ore spawn rate reduced by x-amount - Includes: coal, iron, lapis lazuli, gold, diamond, redstone, emerald, & nether quartz  
 Fishing success rate reduced by x-amount  
 Reduce seeds dropped from grass  
 Reduce seeds dropped from crops  
