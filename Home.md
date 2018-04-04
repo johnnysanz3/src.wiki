@@ -1,7 +1,7 @@
 ### Current Features:
 
 Nether - overworld ratio changed to 1:1  
-Chance for crop growth(melons/pumpkins/wheat/carrots/potatoes) on eligible ticks reduced by 50%  
+Chance for crop growth(melons/pumpkins/wheat/carrots/potatoes/beetroots) on eligible ticks reduced by 50%  
 Animal breeding cooldown increased from 5 min to 25 minutes.
 
 ### To-do features:
