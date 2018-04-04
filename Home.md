@@ -12,7 +12,7 @@ Increase damage from falling
 Reduce bonemeal success on crop growth  
 Coordinates disabled (client only)
 
-Scratched Features:
+### Scratched Features:
 
 Reduce seeds dropped from grass  
 Reduce seeds dropped from crops  
