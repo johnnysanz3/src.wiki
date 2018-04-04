@@ -8,9 +8,11 @@ Animal breeding cooldown increased from 5 min to 25 minutes.
 
 Wood 1 : 1 ratio  
 Fishing success rate reduced by x-amount  
-Reduce seeds dropped from grass  
-Reduce seeds dropped from crops  
 Increase damage from falling  
 Reduce bonemeal success on crop growth  
 Coordinates disabled (client only)
-  
+
+Scratched Features:
+
+Reduce seeds dropped from grass  
+Reduce seeds dropped from crops  
