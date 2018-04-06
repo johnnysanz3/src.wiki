@@ -2,7 +2,7 @@
 
 Nether - overworld ratio changed to 1:1  
 Chance for crop growth(melons/pumpkins/wheat/carrots/potatoes/beetroots) on eligible ticks reduced by 50%  
-Animal breeding cooldown increased from 5 min to 25 minutes.
+Animal breeding cooldown increased from 5 min to 25 minutes.  
 Wood Log > wood planks ratio 1:1 
 
 ### To-do features:
